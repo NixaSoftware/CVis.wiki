@@ -7,7 +7,11 @@ O time decidiu por usar o SCRUM, fazendo algumas adaptações no que se refere �
 
 O Sprint Backlog é descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1)
 
-# Membros do time e papéis
+### Product Backlog
+| Tarefa | Descrição |
+| --- | --- |
+
+## Membros do time e papéis
 Giovana Morais | Desenvolvedora -- [GitHub](http://github.com/giovana-morais)    
 Giovanna Blasco | Desenvolvedora e SCRUM Master -- [GitHub](http://github.com/gioblasco)    
 Ingrid Santos | Desenvolvedora -- [GitHub](http://github.com/ingridmsp)    

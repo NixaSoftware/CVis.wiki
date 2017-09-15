@@ -20,7 +20,7 @@ O Sprint Backlog é descrito e atualizado neste [link](https://github.com/NixaSo
 
 ## Membros do time e papéis
 Giovana Morais | Desenvolvedora - [GitHub](http://github.com/giovana-morais)    
-Giovanna Blasco | Desenvolvedora e SCRUM Master -- [GitHub](http://github.com/gioblasco)    
+Giovanna Blasco | Desenvolvedora e SCRUM Master - [GitHub](http://github.com/gioblasco)    
 Ingrid Santos | Desenvolvedora - [GitHub](http://github.com/ingridmsp)    
 Lucas Yoshimura | Desenvolvedor - [GitHub](http://github.com/lucasyoshimura)    
 

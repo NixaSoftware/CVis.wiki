@@ -11,9 +11,6 @@ O time decidiu por usar o SCRUM, fazendo algumas adaptações no que se refere �
 ## Documentação
 Como usar a interface será explicado na seção [[documentação|documentação]]. No decorrer do desenvolvimento, essa seção será incrementada com a usagem básica e com alguns exemplos. 
 
-### Sprint Backlog
-O Sprint Backlog é descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1)
-
 ### Product Backlog
 | Tarefa | Descrição |
 | --- | --- |

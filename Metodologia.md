@@ -16,7 +16,6 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.
 
 ### Requisitos Funcionais
-
 ### Requisitos Não-Funcionais
 
 ## Referências

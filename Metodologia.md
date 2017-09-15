@@ -16,5 +16,5 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.
 
 ## Referências
-Mais detalhes sobre a metodologia podem ser encontradas em 
+Mais detalhes sobre a metodologia podem ser encontrados em 
 - [SCRUM](http://www.desenvolvimentoagil.com.br/scrum/)

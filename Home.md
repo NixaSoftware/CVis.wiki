@@ -11,10 +11,6 @@ O time decidiu por usar o SCRUM, fazendo algumas adaptações no que se refere �
 ## Documentação
 Como usar a interface será explicado na seção [[documentação|documentação]]. No decorrer do desenvolvimento, essa seção será incrementada com a usagem básica e com alguns exemplos. 
 
-### Product Backlog
-| Tarefa | Descrição |
-| --- | --- |
-
 ## Membros do time e papéis
 Giovana Morais | Desenvolvedora - [GitHub](http://github.com/giovana-morais)    
 Giovanna Blasco | Desenvolvedora e SCRUM Master - [GitHub](http://github.com/gioblasco)    

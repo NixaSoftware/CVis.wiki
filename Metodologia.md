@@ -9,7 +9,10 @@ Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil.
 | Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor |
 | Upload | Fornecer os dois uploads com opção de escolha de algoritmos |
 | Verificar arquivos | Verificar se arquivos de upload são arquivos texto e estão no formato correto para rodar nos algoritmos |
+| Tratar entrada de algoritmos | Verificar os parâmetros de cada algoritmo para que este receba os dados requisitados para um funcionamento correto |
+| Combinação de algoritmos | Código de integração de todos os algoritmos pré-desenvolvidos para que as combinações sejam feitas de acordo com as escolhas do usuário |
 | Visualização dinâmica | Modificar a visualização de resultados atual para aumentar a interação com o usuário |
+| Integrar JavaScript com Python | Fazer integração de códigos de carregamento de arquivos e visualização final |
 
 ## Sprint Backlog
 Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal qual será descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1).

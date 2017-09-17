@@ -25,6 +25,9 @@ O grupo optou por não utilizar o método tradicional de User Stories e Casos de
 1. O sistema deve permitir o upload de data sets em combinação com algoritmos pré-desenvolvidos
 2. O sistema deve permitir o upload de partições prontas
 3. O sistema deve apresentar a visualização de resultados dos algoritmos
+4. O sistema deve permitir a interação do usuário com a visualização gerada
+5. O sistema deve permitir o encadeamento dos algoritmos pré-desenvolvidos
+6. O sistema deverá conferir se os arquivos de entrada seguem um padrão pré-definido 
 
 ### Requisitos Não-Funcionais
 1. O sistema deve ter desenvolvimento em interface Web

@@ -22,7 +22,11 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.
 
 ### Requisitos Funcionais
+
 ### Requisitos Não-Funcionais
+1. O sistema deve ter desenvolvimento em interface Web
+2. O sistema deve ter compatibilidade com as versões mais recentes dos navegadores Google Chrome e Mozilla Firefox
+3. As funcionalidades do sistema devem ser todas apresentadas em apenas uma página
 
 ## Referências
 Mais detalhes sobre a metodologia podem ser encontrados em 

@@ -9,7 +9,11 @@ Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal q
 
 
 ## Weekly Scrum
-As reuniões serão semanais para o acompanhamento do andamento do projeto, de forma que todo o grupo saiba o que ocorre e dos possíveis erros e dificuldades no decorrer do projeto. 
+As reuniões serão semanais para o acompanhamento do andamento do projeto, de forma que todo o grupo saiba o que ocorre e dos possíveis erros e dificuldades no decorrer do projeto.
+
+### Reuniões
+| Data | Discussão |
+| 15/09/2017 | Definição de MVP com mediação do cliente |
 
 
 ## Requisitos

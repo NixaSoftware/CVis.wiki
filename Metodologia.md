@@ -3,6 +3,13 @@ Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil.
 ## Product Backlog
 | Tarefa | Descrição |
 | --- | --- |
+| Documentação do sistema | Documentar as formas de uso do sistema |
+| Front-end da página | Oferecer todas as funcionalidades do sistema em uma página única com Sobre, Como Usar, Contato e Restrições da Fapesp |
+| Preparo do servidor | Deixar o servidor configurado para o recebimento do sistema |
+| Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor em português e inglês |
+| Upload | Fornecer os dois uploads com opção de escolha de algoritmos |
+| Verificar arquivos | Verificar se arquivos de upload são arquivos texto e estão no formato correto para rodar nos algoritmos |
+| Visualização dinâmica | Modificar a visualização de resultados atual para aumentar a interação com o usuário |
 
 ## Sprint Backlog
 Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal qual será descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1).

@@ -14,6 +14,7 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 ### Reuniões
 | Data | Discussão |
 | --- | --- |
+| 15/09/2017 | Definição do MVP com mediação do cliente e extração de requisitos |
 
 
 ## Requisitos

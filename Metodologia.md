@@ -22,6 +22,10 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.
 
 ### Requisitos Funcionais
+1. O sistema deve permitir o upload de data sets em combinação com algoritmos pré-desenvolvidos
+2. O sistema deve permitir o upload de partições prontas
+3. O sistema deve apresentar a visualização de resultados dos algoritmos
+4. O sistema deve permitir o download dos resultados em formato .JPG, .PNG e .PDF
 
 ### Requisitos Não-Funcionais
 1. O sistema deve ter desenvolvimento em interface Web

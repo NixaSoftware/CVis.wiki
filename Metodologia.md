@@ -17,6 +17,7 @@ Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil.
 | Gerar a visualização | Gerar a visualização a partir da ferramenta CViz e gerar informações necessárias a respeito |
 | Visualização dinâmica | Modificar a visualização de resultados atual para aumentar a interação com o usuário |
 | Download da visualização | Permitir que o usuário faça o download em arquivo .png, .jpeg ou .pdf |
+| Inserir o login e o controle de histórico | O usuário poderá conferir quais as operações e manipulações de partições/datasets já foram feitas em usagens anteriores do sistema |
 
 ## Sprint Backlog
 Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal qual será descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1).

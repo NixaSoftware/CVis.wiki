@@ -7,12 +7,16 @@ Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil.
 | Front-end da página | Oferecer todas as funcionalidades do sistema em uma página única com Sobre, Como Usar, Contato e Restrições da Fapesp |
 | Preparo do servidor | Deixar o servidor configurado para o recebimento do sistema |
 | Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor |
-| Upload | Fornecer os dois uploads com opção de escolha de algoritmos |
+| Upload de dataset | Upload de dataset com escolha dos algoritmos |
+| Particionamento de dataset | A partir do upload, particionar o dataset e preparar para o próximo processamento dos dados |
+| Upload de partições | Upload de partições com escolha dos algoritmos |
 | Verificar arquivos | Verificar se arquivos de upload são arquivos texto e estão no formato correto para rodar nos algoritmos |
 | Tratar entrada de algoritmos | Verificar os parâmetros de cada algoritmo para que este receba os dados requisitados para um funcionamento correto |
 | Combinação de algoritmos | Código de integração de todos os algoritmos pré-desenvolvidos para que as combinações sejam feitas de acordo com as escolhas do usuário |
-| Visualização dinâmica | Modificar a visualização de resultados atual para aumentar a interação com o usuário |
 | Integrar JavaScript com Python | Fazer integração de códigos de carregamento de arquivos e visualização final |
+| Gerar a visualização | Gerar a visualização a partir da ferramenta CViz e gerar informações necessárias a respeito |
+| Visualização dinâmica | Modificar a visualização de resultados atual para aumentar a interação com o usuário |
+| Download da visualização | Permitir que o usuário faça o download em arquivo .png, .jpeg ou .pdf |
 
 ## Sprint Backlog
 Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal qual será descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1).

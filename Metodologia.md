@@ -42,7 +42,8 @@ O grupo optou por não utilizar o método tradicional de User Stories e Casos de
 3. O sistema deve apresentar a visualização de resultados dos algoritmos
 4. O sistema deve permitir o download das visualizações geradas
 5. O sistema deve permitir o encadeamento dos algoritmos pré-desenvolvidos
-6. O sistema deverá conferir se os arquivos de entrada seguem um padrão pré-definido 
+6. O sistema deverá conferir se os arquivos de entrada seguem um padrão pré-definido
+7. O sistema deve disponibilizar o código resultante do processamento do encadeamento de algoritmos 
 
 ### Requisitos Não-Funcionais
 1. O sistema deve ter desenvolvimento em interface Web

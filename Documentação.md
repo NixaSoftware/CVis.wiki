@@ -5,7 +5,7 @@ Em seguida, é oferecida a opção de fazer o upload de partições e assim, int
 
 Se o usuário optar por não fazer o upload das partições, é ofertado o processamento do dataset por Algoritmos Básicos de clusterização como o _K-Means, Single-Link, Centroid-Link, Average-Link, Complete-link, SNN_, que pode ser feito de maneira combinada ou individual. Além disso, também é possível selecionar o processamento pelo algoritmo de clusterização _MOCLE_. O usuário também deve oferecer outros parâmetros para a execução dos algoritmos, como o crossover, que pode ocorrer entre Distância Euclidiana ou Correlação de Pearson para Algoritmos Básicos e entre MCLA e HBGF para o _MOCLE_ e complementarmente, o mínimo e o máximo número de Clusters.
 
-Se o usuário optar por fazer o upload das partições, ele deve selecionar arquivos em .clu. EM seguida, é ofertado apenas o processamento opcional da partição pelo _MOCLE_. Se a opção for selecionada, o usuário deve oferecer parâmetros para a execução do algoritmo, como o crossover, que pode ocorrer entre MCLA e HBGF para o _MOCLE_ e também, o mínimo e o máximo número de Clusters.
+Se o usuário optar por fazer o upload das partições, ele deve selecionar arquivos em .clu. Em seguida, é ofertado apenas o processamento opcional da partição pelo _MOCLE_. Se a opção for selecionada, o usuário deve oferecer parâmetros para a execução do algoritmo, como o crossover, que pode ocorrer entre MCLA e HBGF para o _MOCLE_ e também, o mínimo e o máximo número de Clusters.
 
 A partir deste ponto, com os parâmetros preenchidos, o usuário tem a oportunidade de ver os resultados do processamento dos algoritmos sob seu data set ou partições. Para isso, só deve clicar em _View Results_.
 

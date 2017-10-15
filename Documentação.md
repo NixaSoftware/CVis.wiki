@@ -12,5 +12,7 @@ A partir deste ponto, com os parâmetros preenchidos, o usuário tem a oportunid
 Dependendo dos arquivos a serem processados e a quantidade de algoritmos selecionados, esta fase pode demorar um pouco.
 
 Por fim, é disponibilizada a visualização de dados em formato de tabela, com as partições organizadas e a opção de filtrar os dados entre Todos Clusters e Clusters Distintos e com a modificação do mínimo e máximo de Clusters. Detalhes informativos também aparecerão acima da tabela.
+
+Na interface também são concedidas maneiras de citação da ferramenta, forma de utilização e contato dos responsáveis.
  
 ## Exemplos

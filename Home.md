@@ -1,7 +1,7 @@
 # CVis
 ## Descrição do projeto
 O seguinte projeto propõe uma interface de integração para módulos de clusterização e visualização das partições resultantes, mostrando a relação do conjunto de dados que foi processado.        
-O sistema deverá ser capaz de realizar o upload dos dados (inputs) e, a partir de algoritmos selecionados, mostrar a visualização de resultados. Além disso, deverá ser capaz de gerenciar contas e guardar históricos no servidor local. 
+O sistema deverá ser capaz de realizar o upload dos dados (inputs) e, a partir de algoritmos selecionados, mostrar a visualização de resultados.
 Mais informações a respeito do processamento de dados feito pelos algotimos que
 serão disponibilizados são descritos no presente [artigo](./paperCVIs.pdf).
 

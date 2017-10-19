@@ -1,6 +1,8 @@
 Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil. 
 
 ## Product Backlog
+O Product Backlog é responsável por resumir as tarefas que serão desenvolvidas durante todo o semestre.
+
 | Tarefa | Descrição |
 | --- | --- |
 | Documentação do sistema | Documentar as formas de uso do sistema |
@@ -15,9 +17,7 @@ Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil.
 | Combinação de algoritmos | Código de integração de todos os algoritmos pré-desenvolvidos para que as combinações sejam feitas de acordo com as escolhas do usuário |
 | Integrar JavaScript com Python | Fazer integração de códigos de carregamento de arquivos e visualização final |
 | Gerar a visualização | Gerar a visualização a partir da ferramenta CViz e gerar informações necessárias a respeito |
-| Visualização dinâmica | Modificar a visualização de resultados atual para aumentar a interação com o usuário |
 | Download da visualização | Permitir que o usuário faça o download em arquivo .png, .jpeg ou .pdf |
-| Inserir o login e o controle de histórico | O usuário poderá conferir quais as operações e manipulações de partições/datasets já foram feitas em usagens anteriores do sistema |
 
 ## Sprint Backlog
 Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal qual será descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1).
@@ -31,7 +31,11 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 | --- | --- |
 | 05/09/2017 | Estabelecimento do tema do projeto |
 | 15/09/2017 | Definição do MVP com mediação do cliente e extração de requisitos |
-
+| 22/09/2017 | Esclarecimentos de dúvidas com a cliente e retirada de chave SSH de acesso ao servidor |
+| 25/09/2017 | Instalação de bibliotecas e integração entre JavaScript e Python |
+| 29/09/2017 | Acesso aos diretórios de algoritmos |
+| 09/09/2017 | Esclarecimento de dúvidas sobre a execução dos algoritmos, comentários sobre design do front-end e estabelecimento de organização dos diretórios |
+| 10/09/2017 | "Maratona" de Desenvolvimento |
 
 ## Requisitos
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.
@@ -43,7 +47,6 @@ O grupo optou por não utilizar o método tradicional de User Stories e Casos de
 4. O sistema deve permitir o download das visualizações geradas
 5. O sistema deve permitir o encadeamento dos algoritmos pré-desenvolvidos
 6. O sistema deverá conferir se os arquivos de entrada seguem um padrão pré-definido
-7. O sistema deve disponibilizar o código resultante do processamento do encadeamento de algoritmos 
 
 ### Requisitos Não-Funcionais
 1. O sistema deve ter desenvolvimento em interface Web

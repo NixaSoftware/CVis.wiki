@@ -5,7 +5,7 @@ O sistema deverá ser capaz de realizar o upload dos dados (inputs) e, a partir 
 Mais informações a respeito do processamento de dados feito pelos algotimos que
 serão disponibilizados são descritos no presente [artigo](./paperCVIs.pdf).
 
-## Desenvolvimento do projeto
+## Processo de Desenvolvimento
 O time decidiu por usar o SCRUM, fazendo algumas adaptações no que se refere à frequência das reuniões. A metodologia de desenvolvimento com mais detalhes na seção [[metodologia|metodologia]].    
 
 ## Documentação

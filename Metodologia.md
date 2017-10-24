@@ -34,9 +34,10 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 | 22/09/2017 | Esclarecimentos de dúvidas com a cliente e retirada de chave SSH de acesso ao servidor |
 | 25/09/2017 | Instalação de bibliotecas e integração entre JavaScript e Python |
 | 29/09/2017 | Acesso aos diretórios de algoritmos |
-| 09/09/2017 | Esclarecimento de dúvidas sobre a execução dos algoritmos, comentários sobre design do front-end e estabelecimento de organização dos diretórios |
-| 10/09/2017 | "Maratona" de Desenvolvimento |
-| 16/09/2017 | Entrega do MVP 1 |
+| 09/10/2017 | Esclarecimento de dúvidas sobre a execução dos algoritmos, comentários sobre design do front-end e estabelecimento de organização dos diretórios |
+| 10/10/2017 | "Maratona" de Desenvolvimento |
+| 16/10/2017 | Entrega do MVP 1 |
+| 24/10/2017 | |
 
 ## Requisitos
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.

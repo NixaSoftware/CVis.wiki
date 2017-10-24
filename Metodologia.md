@@ -37,7 +37,7 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 | 09/10/2017 | Esclarecimento de dúvidas sobre a execução dos algoritmos, comentários sobre design do front-end e estabelecimento de organização dos diretórios |
 | 10/10/2017 | "Maratona" de Desenvolvimento |
 | 16/10/2017 | Entrega do MVP 1 |
-| 24/10/2017 | |
+| 24/10/2017 | Feedback do Cliente e estabelecimento das tarefas MVP2 |
 
 ## Requisitos
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.

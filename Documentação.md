@@ -1,6 +1,4 @@
 ## Uso básico
-Suscetível à mudanças.
-
 Inicialmente, o usuário possui a opção de fazer o upload de um conjunto de dados (em .txt).
 
 Em seguida, é oferecida a opção de fazer o upload de partições e assim, interface segue duas linhas de processamento de visualização dos dados.
@@ -16,5 +14,7 @@ Dependendo dos arquivos a serem processados e a quantidade de algoritmos selecio
 Por fim, é disponibilizada a visualização de dados em formato de tabela, com as partições organizadas e a opção de filtrar os dados entre Todos Clusters e Clusters Distintos e com a modificação do mínimo e máximo de Clusters. Detalhes informativos também aparecerão acima da tabela.
 
 Na interface também são concedidas maneiras de citação da ferramenta, forma de utilização e contato dos responsáveis.
+
+**Suscetível à mudanças.**
  
 ## Exemplos

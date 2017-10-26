@@ -1,4 +1,6 @@
 ## Uso básico
+A ser alterado.
+
 Inicialmente, o usuário possui a opção de fazer o upload de um conjunto de dados (em .txt).
 
 Em seguida, é oferecida a opção de fazer o upload de partições e assim, interface segue duas linhas de processamento de visualização dos dados.

@@ -1,5 +1,5 @@
 ## Uso básico
-A ser alterado.
+Suscetível à mudanças.
 
 Inicialmente, o usuário possui a opção de fazer o upload de um conjunto de dados (em .txt).
 

@@ -10,8 +10,8 @@ O Product Backlog é responsável por resumir as tarefas que serão desenvolvida
 | **Preparo do servidor** | **Deixar o servidor configurado para o recebimento do sistema** |
 | Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor |
 | Upload de dataset | Upload de dataset com escolha dos algoritmos básicos e Mocle ou básicos ou Mocle |
-| Particionamento de dataset | A partir do upload, particionar o dataset e preparar para o próximo processamento dos dados |
-| Upload de partições | Upload de partições para visualização |
+|**Particionamento de dataset**| **A partir do upload do dataset, processar os dados com os algoritmos escolhidos pelo usuário** |
+| **Upload de partições** | **Upload de partições para visualização** |
 | **Verificar arquivos** | **Verificar se arquivos de upload são arquivos texto e estão no formato correto para rodar nos algoritmos** |
 | **Tratar entrada de algoritmos** | **Verificar os parâmetros de cada algoritmo para que este receba os dados requisitados para um funcionamento correto** |
 | **Combinação de algoritmos** | **Código de integração de todos os algoritmos pré-desenvolvidos para que as combinações sejam feitas de acordo com as escolhas do usuário** |

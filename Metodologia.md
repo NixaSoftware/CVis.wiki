@@ -1,7 +1,7 @@
 Para o projeto, o grupo decidiu usar o SCRUM, uma metodologia ágil. 
 
 ## Product Backlog
-O Product Backlog é responsável por resumir as tarefas que serão desenvolvidas durante todo o semestre. Os itens destacados na tabela, já foram realizados, porém são suscetíveis à mudanças.
+O Product Backlog é responsável por resumir as tarefas que serão desenvolvidas durante todo o semestre. Os itens destacados na tabela abaixo, já foram realizados, porém estão suscetíveis à mudanças.
 
 | Tarefa | Descrição |
 | --- | --- |

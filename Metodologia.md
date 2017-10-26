@@ -6,7 +6,7 @@ O Product Backlog é responsável por resumir as tarefas que serão desenvolvida
 | Tarefa | Descrição |
 | --- | --- |
 | Documentação do sistema | Documentar as formas de uso do sistema |
-| **Front-end da página **| **Oferecer todas as funcionalidades do sistema em uma página única com Sobre, Como Usar, Contato e Restrições da Fapesp** |
+| **Front-end da página**| **Oferecer todas as funcionalidades do sistema em uma página única com Sobre, Como Usar, Contato e Restrições da Fapesp** |
 | **Preparo do servidor** | **Deixar o servidor configurado para o recebimento do sistema** |
 | Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor |
 | Upload de dataset | ****Upload de dataset com escolha dos algoritmos**** |

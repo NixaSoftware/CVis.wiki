@@ -9,7 +9,7 @@ O Product Backlog é responsável por resumir as tarefas que serão desenvolvida
 | **Front-end básico**| **Oferecer algumas funcionalidades principais em conjunto com Sobre, Como Usar, Contato e Restrições da Fapesp** |
 | **Preparo do servidor** | **Deixar o servidor configurado para o recebimento do sistema** |
 | Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor |
-| Upload de dataset | Upload de dataset com escolha dos algoritmos básicos e Mocle ou básicos ou Mocle |
+| **Upload de dataset** | **Upload de dataset com escolha dos algoritmos básicos e Mocle ou básicos ou Mocle** |
 |**Particionamento de dataset**| **A partir do upload do dataset, processar os dados com os algoritmos escolhidos pelo usuário** |
 | **Upload de partições** | **Upload de partições para visualização** |
 | **Verificar arquivos** | **Verificar se arquivos de upload são arquivos texto e estão no formato correto para rodar nos algoritmos** |

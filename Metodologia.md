@@ -40,6 +40,7 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 | 16/10/2017 | Entrega do MVP 1 |
 | 24/10/2017 | Feedback do Cliente e estabelecimento das tarefas do MVP2 |
 | 27/10/2017 | Confirmação do caminho de dados |
+| 06/11/2017 | Fim e feedback da Sprint 1 do MVP 2 |
 
 ## Requisitos
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.

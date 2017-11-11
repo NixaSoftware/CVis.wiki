@@ -7,7 +7,7 @@ O Product Backlog é responsável por resumir as tarefas que serão desenvolvida
 | --- | --- |
 | Documentação do sistema | Documentar as formas de uso do sistema |
 | **Front-end básico**| **Oferecer algumas funcionalidades principais em conjunto com Sobre, Como Usar, Contato e Restrições da Fapesp** |
-| **Preparo do servidor** | **Deixar o servidor configurado para o recebimento do sistema** |
+| Preparo do servidor | Deixar o servidor configurado para o recebimento do sistema |
 | Documentação do servidor | Documentar os modos de configuração para o funcionamento do servidor |
 | **Upload de dataset** | **Upload de dataset com escolha dos algoritmos básicos e Mocle ou básicos ou Mocle** |
 |**Particionamento de dataset**| **A partir do upload do dataset, processar os dados com os algoritmos escolhidos pelo usuário** |
@@ -16,8 +16,8 @@ O Product Backlog é responsável por resumir as tarefas que serão desenvolvida
 | **Tratar entrada de algoritmos** | **Verificar os parâmetros de cada algoritmo para que este receba os dados requisitados para um funcionamento correto** |
 | **Combinação de algoritmos** | **Código de integração de todos os algoritmos pré-desenvolvidos para que as combinações sejam feitas de acordo com as escolhas do usuário** |
 | **Integrar JavaScript com Python** | **Fazer integração de códigos de carregamento de arquivos e visualização final** |
-| Gerar a visualização | Gerar a visualização em outra página e gerar informações necessárias a respeito |
-| Filtrar visualização | Oferecer um filtro para que a visualização seja apresentada dinamicamente |
+| **Gerar a visualização** | **Gerar a visualização em outra página e gerar informações necessárias a respeito** |
+| **Filtrar visualização** | **Oferecer um filtro para que a visualização seja apresentada dinamicamente** |
 | Download da visualização | Permitir que o usuário faça o download em arquivo .png, .jpeg ou .pdf |
 
 ## Sprint Backlog

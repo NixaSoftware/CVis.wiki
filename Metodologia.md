@@ -13,12 +13,12 @@ O Product Backlog é responsável por resumir as tarefas que serão desenvolvida
 |**Particionamento de dataset**| **A partir do upload do dataset, processar os dados com os algoritmos escolhidos pelo usuário** |
 | **Upload de partições** | **Upload de partições para visualização** |
 | **Verificar arquivos** | **Verificar se arquivos de upload são arquivos texto e estão no formato correto para rodar nos algoritmos** |
-| **Tratar entrada de algoritmos** | **Verificar os parâmetros de cada algoritmo para que este receba os dados requisitados para um funcionamento correto** |
+| Tratar entrada de algoritmos | Verificar os parâmetros de cada algoritmo para que este receba os dados requisitados para um funcionamento correto |
 | **Combinação de algoritmos** | **Código de integração de todos os algoritmos pré-desenvolvidos para que as combinações sejam feitas de acordo com as escolhas do usuário** |
 | **Integrar JavaScript com Python** | **Fazer integração de códigos de carregamento de arquivos e visualização final** |
 | **Gerar a visualização** | **Gerar a visualização em outra página e gerar informações necessárias a respeito** |
-| **Filtrar visualização** | **Oferecer um filtro para que a visualização seja apresentada dinamicamente** |
-| Download da visualização | Permitir que o usuário faça o download em arquivo .png, .jpeg ou .pdf |
+| Filtrar visualização | Oferecer um filtro para que a visualização seja apresentada dinamicamente |
+| **Download da visualização** | **Permitir que o usuário faça o download em arquivo .png, .jpeg ou .pdf** |
 
 ## Sprint Backlog
 Nosso Sprint Backlog será feito no modelo de Quadro de Tarefas de Kanban, tal qual será descrito e atualizado neste [link](https://github.com/NixaSoftware/CVis/projects/1).
@@ -41,6 +41,7 @@ As reuniões serão semanais para o acompanhamento do andamento do projeto, de f
 | 24/10/2017 | Feedback do Cliente e estabelecimento das tarefas do MVP2 |
 | 27/10/2017 | Confirmação do caminho de dados |
 | 06/11/2017 | Fim e feedback da Sprint 1 do MVP 2 |
+| 24/11/2017 | Esclarecimento sobre erros de funcionamento dos algoritmos base |
 
 ## Requisitos
 O grupo optou por não utilizar o método tradicional de User Stories e Casos de Aceitação. Para representar as necessidades do sistema a ser desenvolvido, criaremos uma relação de requisitos: Funcionais e Não-funcionais.

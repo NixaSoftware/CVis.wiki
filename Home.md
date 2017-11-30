@@ -9,7 +9,7 @@ serão disponibilizados são descritos no presente [artigo](./paperCVIs.pdf).
 O time decidiu por usar o SCRUM, fazendo algumas adaptações no que se refere à frequência das reuniões. A metodologia de desenvolvimento com mais detalhes na seção [[metodologia|metodologia]].    
 
 ## Documentação
-Como usar a interface será explicado na seção [[documentação|documentação]]. No decorrer do desenvolvimento, essa seção será incrementada com a usagem básica e com alguns exemplos que futuramento serão disponibilizados em um artigo completo. 
+Como usar a interface será explicado na seção [[documentação|documentação]]. No decorrer do desenvolvimento, essa seção será incrementada com a usagem básica e com alguns exemplos que futuramente serão disponibilizados em um artigo completo. 
 
 ## Membros do time e papéis
 Giovana Morais | Desenvolvedora - [GitHub](http://github.com/giovana-morais)    

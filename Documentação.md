@@ -6,6 +6,7 @@ Após o upload, clique em 'Continue'. Assim, você poderá fazer escolhas do que
 * Rodar o dataset em Algoritmos Básicos e no Mocle
 * Rodar o dataset com upload de partições para o Mocle
 * Fazer o upload de partições
+
 Ao escolher uma dessas ações, você deve preencher os parâmetros dos algoritmos escolhidos. Todos são explicados na parte inferior da página, na seção 'Usage'.
 Para ver a visualização de resultado aos parâmetros escolhidos, clique em 'Generate Visualization'.
 Dependendo dos algoritmos escolhidos, o resultado pode demorar alguns minutos para ser gerado, portanto é necessário paciência.

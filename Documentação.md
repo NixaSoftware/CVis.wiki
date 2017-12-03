@@ -1,5 +1,5 @@
 ## Uso básico
-Para iniciar a aplicação basta acessar o site [http://lasid.sor.ufscar.br/CVis](lasid.sor.ufscar.br/CVis).
+Para iniciar a aplicação basta acessar o site [lasid.sor.ufscar.br/CVis](http://lasid.sor.ufscar.br/CVis).
 Em seguida, você se deparará com uma interface de upload de datasets. Para tal, você deve fornecer um dataset que desejar em formato .txt.
 Após o upload, clique em 'Continue'. Assim, você poderá fazer escolhas do que fazer com os seus dados, você possui 4 opções:
 * Rodar o dataset apenas em Algoritmos Básicos
